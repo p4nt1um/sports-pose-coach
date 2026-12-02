@@ -12,7 +12,7 @@
  *   3. 全局 node_modules
  *   4. Chromium：环境变量 → ms-playwright 缓存里最新的那份 → 交给 playwright 自己找
  *
- * 装不上时的提示见下方 missing()，README「开发命令」一节也有同样说明。
+ * 装不上时的提示见下方 missing()，技术说明「开发命令」一节也有同样说明。
  */
 
 const fs = require('fs');
